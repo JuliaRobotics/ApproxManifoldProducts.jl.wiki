@@ -1,7 +1,7 @@
 Welcome to the ApproxManifoldProducts.jl wiki!
 
 
-# Work Assumptions
+# Working Assumptions
 
 - `Manifolds.exp_lie != Manifolds.exp` even at identity,
 - `Trivialized Jl == Jr` [VanGoor Mahony 2004]
