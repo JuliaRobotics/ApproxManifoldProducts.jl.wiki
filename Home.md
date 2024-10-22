@@ -13,3 +13,5 @@ Welcome to the ApproxManifoldProducts.jl wiki!
 - for Lie Groups, is a push forward (using Jacobian of function Manifolds.translate) equivalent to the parallel transport.  And, how does this relate to left-invariance
 
 - Manifolds.translate_diff vs Chirikjian Vol.2 ~p30 Jacobian (see about basis and generating Jacobian).  See also Forney Jacobian and push-forward vs basis.
+
+- Compare manifold approach vs vector field approach.
