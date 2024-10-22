@@ -18,3 +18,5 @@ Welcome to the ApproxManifoldProducts.jl wiki!
 - Compare manifold approach vs vector field approach.
 
 - Left invariant vector transport is invariant (i.e. identity)
+
+- is dLa (a map), i.e. the differential/derivative, is this also the Jacobian
