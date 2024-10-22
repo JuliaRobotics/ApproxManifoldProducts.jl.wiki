@@ -14,7 +14,7 @@ Welcome to the ApproxManifoldProducts.jl wiki!
 
 - Manifolds.translate_diff vs Chirikjian Vol.2 ~p30 Jacobian (see about basis and generating Jacobian).  See also Forney Jacobian and push-forward vs basis.  Differential of group translate is vector transport. 8-o https://math.stackexchange.com/questions/2066207/how-can-one-define-parallel-transport-on-lie-groups
   - Differential vs Jacobian only one has direction
-  - if you transport (maybe push forward) two vectors from TpM to TqM, and they no longer match up, then there is torsion along the path/geodesic?
+  - if you transport (maybe push forward) two vectors from TpM to TqM, and they no longer match up, then there is torsion along the path/geodesic?  Does this relate to commutability
 
 - Compare manifold approach vs vector field approach.
 
