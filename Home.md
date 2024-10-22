@@ -7,3 +7,9 @@ Welcome to the ApproxManifoldProducts.jl wiki!
 - `Trivialized Jl == Jr` [VanGoor Mahony 2024]
 - if the metric is biinvariant, the Cartan-Schouten-0 connection == Levi-Civita
   - e.g. for `M=SO(n), exp(M,) = exp_lie(M,)`
+
+# To Confirm:
+
+- for Lie Groups, is a push forward (using Jacobian of function Manifolds.translate) equivalent to the parallel transport.  And, how does this relate to left-invariance
+
+- Manifolds.translate_diff vs Chirikjian Vol.2 ~p30 Jacobian (see about basis and generating Jacobian)
