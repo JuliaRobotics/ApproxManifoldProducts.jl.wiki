@@ -15,3 +15,5 @@ Welcome to the ApproxManifoldProducts.jl wiki!
 - Manifolds.translate_diff vs Chirikjian Vol.2 ~p30 Jacobian (see about basis and generating Jacobian).  See also Forney Jacobian and push-forward vs basis.  Differential of group translate is vector transport. 8-o
 
 - Compare manifold approach vs vector field approach.
+
+- Left invariant vector transport is invariant (i.e. identity)
