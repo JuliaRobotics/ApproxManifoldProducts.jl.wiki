@@ -21,3 +21,7 @@ Welcome to the ApproxManifoldProducts.jl wiki!
 - Left invariant vector transport is invariant (i.e. identity)
 
 - is dLa (a map), i.e. the differential/derivative, is this also the Jacobian
+
+- when doing parallel transport do you need the following:
+  - Riemannian you need a metric to show the curvature?
+  - for Lie Group you need an affine connection (i.e. covariant derivative, exp_lie, group operation / one parameter subgroup to get geodesic curve along which to transport)
